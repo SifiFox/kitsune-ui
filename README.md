@@ -95,4 +95,6 @@ import { IconHeart, IconStar, IconPlus } from 'kitsune-ui';
 
 ## Лицензия
 
+
+
 MIT
